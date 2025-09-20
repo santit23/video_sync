@@ -1,0 +1,20 @@
+{
+    "cam1": {
+        "detected_frame": 30,
+        "expected_frame": 30,
+        "error_frames": 0,
+        "error_ms": 0.0
+    },
+    "cam2": {
+        "detected_frame": 28,
+        "expected_frame": 32,
+        "error_frames": -4,
+        "error_ms": -133.33333333333334
+    },
+    "cam3": {
+        "detected_frame": 33,
+        "expected_frame": 27,
+        "error_frames": 6,
+        "error_ms": 200.0
+    }
+}
